@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yash — Backend · Security · AI | Portfolio</title>
+<meta name="description" content="Yash — second-year B.Tech CSE at GLA University building intCP, Java/Spring Boot backends, cybersecurity automation and AI-assisted threat analysis.">
+<meta name="theme-color" content="#05070d">
+<meta property="og:title" content="Yash — Portfolio">
+<meta property="og:description" content="Backend developer in the making: Java · Spring Boot · Python · security automation · intCP creator.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/bg-poster.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c2410c'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='bold' fill='white' text-anchor='middle'%3EY%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<div class="bg-wrap" aria-hidden="true">
+  <video id="bgVideo" autoplay muted loop playsinline preload="auto" poster="assets/bg-poster.jpg">
+    <source src="assets/bg.mp4" type="video/mp4">
+  </video>
+  <canvas id="bgCanvas"></canvas>
+  <div class="bg-shade"></div>
+</div>
+
+<header class="nav" id="topNav">
+  <a class="brand" href="#home" aria-label="Yash — home"><span class="brand-mark">Y</span><span class="brand-text">Yash<span class="brand-dot">.</span></span></a>
+  <nav class="nav-links" id="navLinks" aria-label="Primary">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#achievements">Wins</a>
+    <a class="nav-cta" href="#contact">Contact ↗</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><span></span><span></span></button>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <p class="eyebrow reveal"><span class="pulse"></span> Ayodhya, India · Open to build &amp; collaborate</p>
+    <h1 class="reveal" data-delay="80">Hi, I’m <span class="grad-text">Yash</span></h1>
+    <p class="role reveal" data-delay="160">I build <span class="typed" id="typed" aria-label="backends, secure systems, AI tools, animated learning">backends</span><span class="caret" aria-hidden="true">|</span></p>
+    <p class="hero-sub reveal" data-delay="240">Second-year B.Tech CSE at GLA University — focused on cybersecurity automation, ML-assisted threat analysis and systems programming in C, with Java &amp; Spring Boot backends. Creator of <a href="https://intcp.online" target="_blank" rel="noopener">intCP</a>, where every coding problem is taught through its thinking, not just its solution.</p>
+    <div class="hero-actions reveal" data-delay="320">
+      <a class="btn btn-primary magnetic" href="#projects">See my work <span aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost magnetic" href="https://intcp.online" target="_blank" rel="noopener">intCP live ↗</a>
+      <a class="btn btn-ghost magnetic" href="#contact">Get in touch</a>
+    </div>
+    <div class="stats reveal" data-delay="400">
+      <div class="stat"><strong><span class="count" data-target="284">0</span></strong><small>LeetCode solved</small></div>
+      <div class="stat"><strong><span class="count" data-target="64">0</span></strong><small>intCP walkthroughs</small></div>
+      <div class="stat"><strong><span class="count" data-target="31">0</span></strong><small>Manim animations</small></div>
+      <div class="stat"><strong><span class="count" data-target="20">0</span>+</strong><small>merged open-source PRs</small></div>
+    </div>
+    <a class="scroll-cue" href="#about" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <p class="kicker reveal">// about</p>
+    <h2 class="reveal" data-delay="60">Small, complete systems.<br><span class="muted">Documented, tested, easy to run.</span></h2>
+    <div class="about-grid">
+      <div class="glass card reveal" data-delay="120">
+        <p>I’m a second-year Computer Science student who likes the full arc: sketch the idea, build it properly, secure it, document it — then teach it back. intCP started as my own practice habit and grew into a learning site with 64 visual walkthroughs, live client-rendered Manim scenes and a browser Java playground.</p>
+        <p>Alongside it, I contribute to open source in the open — bounded symlink fixes, retry tests, doctor-style fixes — and I’m building toward 100 merged PRs. My security work (AgenticHoney-Pot, CyberSentryAI) explores how AI can help defenders spot and study threats earlier.</p>
+        <div class="chips"><span>Java</span><span>Spring Boot</span><span>Python</span><span>FastAPI</span><span>C</span><span>Postgres</span><span>Next.js</span><span>ManimGL</span></div>
+      </div>
+      <div class="glass card facts reveal" data-delay="200">
+        <div><small>Studying</small><strong>B.Tech CSE · GLA University</strong><span>Aug 2025 — Jun 2029</span></div>
+        <div><small>Focus</small><strong>Security automation · AI threat analysis</strong><span>+ systems programming in C</span></div>
+        <div><small>Building</small><strong>intCP — visual DSA learning</strong><span>64 walkthroughs · auth live since Dec 2026</span></div>
+        <div><small>Also</small><strong>ManimGL freelance · Blue3Brown team</strong><span>Work recognised by the team</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <p class="kicker reveal">// skills</p>
+    <h2 class="reveal" data-delay="60">What I work with</h2>
+    <div class="marquee reveal" data-delay="120" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+    <div class="skill-grid">
+      <article class="glass card skill tilt reveal"><h3>☕ Java backend</h3><p>Java with Spring Boot, readable Scanner-first patterns for learning, real services behind intCP auth.</p><div class="chips"><span>Java</span><span>Spring Boot</span><span>JDBC/Postgres</span></div></article>
+      <article class="glass card skill tilt reveal" data-delay="80"><h3>🐍 Python &amp; AI</h3><p>FastAPI services, automation scripts, ML-assisted threat analysis and AI agents deployed on Google Cloud.</p><div class="chips"><span>Python</span><span>FastAPI</span><span>AI agents</span></div></article>
+      <article class="glass card skill tilt reveal" data-delay="160"><h3>🛡 Security</h3><p>Cybersecurity automation, honeypot research, auth hardening — rate limits, mail anti-bombing, audit trails.</p><div class="chips"><span>Automation</span><span>Honeypots</span><span>Bug bounty</span></div></article>
+      <article class="glass card skill tilt reveal"><h3>🌐 Web platform</h3><p>The intCP stack end-to-end: Next.js, TypeScript, self-hosted Postgres + Better Auth on an Oracle VM.</p><div class="chips"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Tailwind</span></div></article>
+      <article class="glass card skill tilt reveal" data-delay="80"><h3>☁️ Cloud &amp; ops</h3><p>Oracle Cloud VM, Cloudflare DNS/SSL, Docker, GitHub Actions deploys, iCloud custom-domain mail.</p><div class="chips"><span>Oracle VM</span><span>Cloudflare</span><span>Docker</span><span>GitHub</span></div></article>
+      <article class="glass card skill tilt reveal" data-delay="160"><h3>🎬 Animation</h3><p>Manim scenes that render live in the browser — no video files — plus interactive visual explainers.</p><div class="chips"><span>Manim</span><span>ManimGL</span><span>Canvas</span></div></article>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <p class="kicker reveal">// projects</p>
+    <h2 class="reveal" data-delay="60">Things I’ve built</h2>
+    <article class="glass card flagship tilt reveal" data-delay="120">
+      <div class="flag-top"><span class="badge">Flagship · Live</span><span class="flag-links"><a href="https://intcp.online" target="_blank" rel="noopener">intcp.online ↗</a><a href="https://github.com/Yash200531/intCP" target="_blank" rel="noopener">GitHub ↗</a></span></div>
+      <h3>intCP — Practice</h3>
+      <p>An open-source community for understanding <em>how</em> people solve problems. Every walkthrough rebuilds the thought process — intuition, approach, dry run, pitfalls, alternatives — with easy Java &amp; C++, each with its own client-rendered Manim scene. Includes collections by pattern, a browser-only Java playground, saved problems and self-hosted accounts with hardened auth.</p>
+      <div class="flag-stats"><div><strong><span class="count" data-target="64">0</span></strong><small>walkthroughs</small></div><div><strong><span class="count" data-target="31">0</span></strong><small>animations</small></div><div><strong><span class="count" data-target="284">0</span></strong><small>solved synced</small></div></div>
+      <div class="chips"><span>Next.js</span><span>TypeScript</span><span>Postgres</span><span>Better Auth</span><span>Manim</span><span>Cloudflare</span></div>
+    </article>
+    <div class="project-grid">
+      <article class="glass card project tilt reveal"><span class="p-icon">🍯</span><h3>AgenticHoney-Pot</h3><p>AI-driven honeypot research — engaging scammers safely to extract evidence, indicators and patterns defenders can act on.</p><div class="chips"><span>AI agents</span><span>Security</span><span>Python</span></div><a class="p-link" href="https://github.com/Yash200531/AgenticHoney-Pot" target="_blank" rel="noopener">View on GitHub ↗</a></article>
+      <article class="glass card project tilt reveal" data-delay="80"><span class="p-icon">🛰</span><h3>CyberSentryAI</h3><p>Security-automation experiments toward ML-assisted threat analysis — spotting signals earlier, with systems built to be audited.</p><div class="chips"><span>ML</span><span>Threat analysis</span><span>Python</span></div><a class="p-link" href="https://github.com/Yash200531/CyberSentryAI" target="_blank" rel="noopener">View on GitHub ↗</a></article>
+      <article class="glass card project tilt reveal"><span class="p-icon">🔧</span><h3>Open-source contributions</h3><p>Merged fixes across real repos — EarlyBird retry tests on HTTP 429, jvm-mcp bounded launcher symlink resolution, and a growing PR record toward 100.</p><div class="chips"><span>Java</span><span>Testing</span><span>GitHub</span></div><a class="p-link" href="https://github.com/Yash200531" target="_blank" rel="noopener">GitHub profile ↗</a></article>
+      <article class="glass card project tilt reveal" data-delay="80"><span class="p-icon">🎬</span><h3>ManimGL · Blue3Brown</h3><p>Freelance ManimGL animation work with the Blue3Brown team — mathematics brought to life, frame by frame. Work recognised by the team.</p><div class="chips"><span>ManimGL</span><span>Animation</span><span>Freelance</span></div><a class="p-link" href="https://github.com/Yash200531" target="_blank" rel="noopener">See my GitHub ↗</a></article>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section class="section" id="journey">
+    <p class="kicker reveal">// journey</p>
+    <h2 class="reveal" data-delay="60">The road so far</h2>
+    <div class="timeline">
+      <div class="t-item reveal"><span class="t-dot"></span><small>Aug 2025</small><h3>B.Tech CSE begins — GLA University</h3><p>Started the degree (to Jun 2029) with a pull toward systems, security and building things that run.</p></div>
+      <div class="t-item reveal" data-delay="60"><span class="t-dot"></span><small>2026</small><h3>Hackathons &amp; first wins</h3><p>Internal Smart India Hackathon with team CODING MONKS (25th rank), Codepunk at GLA (2nd place), and AI-volution shortlist presented to the IIT Changemaker community.</p></div>
+      <div class="t-item reveal" data-delay="120"><span class="t-dot"></span><small>Nov 2026</small><h3>intCP is born</h3><p>Started intcp.online to learn problems the way people think them — multiple approaches, animated logic, collaborative notes.</p></div>
+      <div class="t-item reveal" data-delay="180"><span class="t-dot"></span><small>Dec 2026</small><h3>Auth live, 64 walkthroughs, daily streaks</h3><p>Self-hosted Postgres + Better Auth with hardened rate-limiting shipped; daily LeetCode + CSES practice feeding five new walkthroughs a day; 20 merged PRs and counting toward 100.</p></div>
+      <div class="t-item reveal" data-delay="240"><span class="t-dot"></span><small>Now</small><h3>Deeper into security &amp; backends</h3><p>Cybersecurity automation, honeypot research and production Java backends — learning in public, one shipped system at a time.</p></div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section" id="achievements">
+    <p class="kicker reveal">// wins &amp; certs</p>
+    <h2 class="reveal" data-delay="60">Milestones</h2>
+    <div class="win-grid">
+      <article class="glass card win tilt reveal"><span class="p-icon">🏆</span><h3>Internal SIH — 25th rank</h3><p>Team CODING MONKS · 15 Sep 2026 · GLA University’s internal Smart India Hackathon selection.</p></article>
+      <article class="glass card win tilt reveal" data-delay="80"><span class="p-icon">🥈</span><h3>Codepunk — 2nd place</h3><p>GLA hackathon podium finish with a working build shipped under the clock.</p></article>
+      <article class="glass card win tilt reveal" data-delay="160"><span class="p-icon">🎓</span><h3>AI-volution · IIT Kharagpur</h3><p>Shortlisted; work presented to the IIT Changemaker community · 30 Jan 2026.</p></article>
+      <article class="glass card win tilt reveal"><span class="p-icon">📜</span><h3>12 certifications</h3><p>Copado (3) · Google Cloud (5) · IBM · Simplilearn · Hack2skill · India AI Impact Buildathon — cloud, agents &amp; AI foundations.</p></article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <p class="kicker reveal">// contact</p>
+    <h2 class="reveal" data-delay="60">Let’s build something<br><span class="grad-text">worth shipping.</span></h2>
+    <p class="contact-sub reveal" data-delay="120">Open-source collabs, backend &amp; security ideas, or just talking intCP — my inbox is open.</p>
+    <div class="contact-actions reveal" data-delay="200">
+      <a class="btn btn-primary magnetic" href="mailto:yashsendit@gmail.com">yashsendit@gmail.com ↗</a>
+      <a class="btn btn-ghost magnetic" href="https://github.com/Yash200531" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-ghost magnetic" href="https://www.linkedin.com/in/yashy31" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-ghost magnetic" href="https://leetcode.com/u/yash3100/" target="_blank" rel="noopener">LeetCode</a>
+    </div>
+    <p class="contact-note reveal" data-delay="280">Prefer intCP? Reach the project at <a href="mailto:help@intcp.online">help@intcp.online</a> or visit <a href="https://intcp.online" target="_blank" rel="noopener">intcp.online</a>.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>© 2026 Yash · Ayodhya, India</span>
+  <span class="footer-mid">Static · free-hosted · no trackers, no frameworks behind the curtain</span>
+  <a href="#home">Back to top ↑</a>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
